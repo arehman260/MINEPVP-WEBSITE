@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/MINEPVP-WEBSITE/">
+  <title>MINEPVP — Rehman Plaz</title>
+  <meta name="description" content="Official MINEPVP website by Rehman Plaz. Download the Android and Windows Minecraft Java launchers, explore the features, and watch Rehman Plaz.">
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=11">
+</head>
+<body>
+  <div class="world" id="world">
+    <video class="world-video" autoplay muted loop playsinline>
+      <source src="assets/background.mp4" type="video/mp4">
+    </video>
+    <div class="world-shade"></div>
+    <canvas id="dust"></canvas>
+    <div class="floaters" id="floaters"></div>
+  </div>
+
+  <div class="gate" id="gate">
+    <div>
+      <img src="assets/logo.jpg" alt="MINEPVP">
+      <p class="pixel">Entering</p>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#top">
+        <img src="assets/logo.jpg" alt="MINEPVP logo">
+        <span class="pixel">MINEPVP</span>
+      </a>
+      <h1 class="mark pixel">REHMAN PLAZ</h1>
+      <nav class="socials" id="header-socials" aria-label="Social"></nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-stage">
+          <img class="hero-character" src="assets/character.png" alt="Rehman Plaz Minecraft character">
+          <article class="card dl-card pc" id="pc-card"></article>
+          <article class="card dl-card android" id="android-card"></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 class="pixel">ENTER THE WORLD OF MINEPVP</h2>
+          <p>Your Minecraft experience, upgraded. Discover powerful tools, smoother gameplay, customization and everything you need in one launcher.</p>
+        </div>
+        <div class="cards" id="feature-cards"></div>
+      </div>
+    </section>
+
+    <section id="watch">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 class="pixel">WATCH REHMAN PLAZ</h2>
+          <p>Explore the latest Minecraft adventures, gameplay, updates and videos.</p>
+        </div>
+        <div class="rail-wrap">
+          <div class="rail" id="rail">
+            <div class="track" id="track"></div>
+          </div>
+          <div class="arrows">
+            <button class="btn" type="button" id="prev">Previous</button>
+            <button class="btn" type="button" id="next">Next</button>
+          </div>
+        </div>
+        <div class="watch-actions">
+          <a class="btn" id="subscribe" href="https://www.youtube.com/@rehmanplaz?sub_confirmation=1">Subscribe to Rehman Plaz</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 class="pixel">JOIN THE REHMAN PLAZ COMMUNITY</h2>
+        </div>
+        <div class="community" id="community-cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <img src="assets/logo.jpg" alt="MINEPVP">
+        <p class="pixel" style="color:#f5c518">REHMAN PLAZ</p>
+        <p>MINEPVP is the Minecraft Java launcher for Android and Windows.</p>
+      </div>
+      <div>
+        <strong>Downloads</strong>
+        <a id="foot-android" href="https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.1/MINEPVP-v1.1-REDESIGN.apk">Android APK</a>
+        <a id="foot-windows" href="https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.1/MINEPVP-Windows.zip">Windows launcher</a>
+      </div>
+      <div>
+        <strong>Social</strong>
+        <a href="https://www.youtube.com/@rehmanplaz">YouTube · @rehmanplaz</a>
+        <a href="https://www.instagram.com/rehmanplaz">Instagram · @rehmanplaz</a>
+        <a href="https://www.facebook.com/rehmanplaz">Facebook · rehmanplaz</a>
+      </div>
+    </div>
+    <div class="wrap copy">© 2026 Rehman Plaz · MINEPVP</div>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="card modal-card">
+      <h3 id="modal-title"></h3>
+      <div class="frame"><iframe id="player" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="modal-actions">
+        <a class="btn ghost" id="open-youtube" href="https://www.youtube.com/@rehmanplaz" target="_blank" rel="noopener">Open on YouTube</a>
+        <button class="btn" type="button" id="close-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/site.js?v=12"></script>
+</body>
+</html>

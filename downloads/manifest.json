@@ -1,0 +1,22 @@
+{
+  "android": {
+    "name": "MINEPVP Android Launcher",
+    "file": "https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.1/MINEPVP-v1.1-REDESIGN.apk",
+    "fileName": "MINEPVP-v1.1-REDESIGN.apk",
+    "versionName": "1.0",
+    "versionCode": 30,
+    "bytes": 254888408,
+    "sizeLabel": "243 MB",
+    "built": "2026-12-15"
+  },
+  "windows": {
+    "name": "MINEPVP PC Launcher",
+    "file": "https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.1/MINEPVP-Windows.zip",
+    "fileName": "MINEPVP-Windows.zip",
+    "versionName": "1.0.0",
+    "bytes": 94082388,
+    "sizeLabel": "89.7 MB",
+    "built": "2026-12-15",
+    "contents": ["MINEPVP.exe", "ScreenRecorderLib.dll", "pvp-world.zip"]
+  }
+}
