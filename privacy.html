@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/MINEPVP-WEBSITE/">
+  <title>Privacy and checks — MINEPVP</title>
+  <meta name="description" content="What the MINEPVP launcher asks for, what was checked on the published files, and what is still open.">
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=12">
+</head>
+<body>
+  <div class="world">
+    <video class="world-video" autoplay muted loop playsinline>
+      <source src="assets/background.mp4" type="video/mp4">
+    </video>
+    <div class="world-shade"></div>
+  </div>
+  <div class="gate" id="gate">
+    <div>
+      <img src="assets/logo.jpg" alt="MINEPVP">
+      <p class="pixel">Entering</p>
+    </div>
+  </div>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="MINEPVP logo">
+        <span class="pixel">MINEPVP</span>
+      </a>
+      <h1 class="mark pixel">PRIVACY</h1>
+      <nav class="socials" aria-label="Social">
+        <a href="https://www.youtube.com/@rehmanplaz"><small>YouTube</small></a>
+        <a href="https://www.instagram.com/rehmanplaz"><small>Instagram</small></a>
+        <a href="https://www.facebook.com/rehmanplaz"><small>Facebook</small></a>
+      </nav>
+    </div>
+  </header>
+  <main class="proof">
+    <div class="wrap">
+      <p class="pixel" style="color:#f5c518">Checked 15 December 2026</p>
+      <h2>What you can verify</h2>
+      <div class="note">
+        <p>This page lists checks that were actually run on the files linked from this site. It is not a security certificate, and it does not say the launcher is free of every risk. Anyone can repeat the file checks below.</p>
+      </div>
+
+      <h2>The file this site offers today</h2>
+      <p>The download buttons still serve the 15 December 2026 release. A newer Android build exists on the build machine and has not been installed on a phone, so it is not the public download.</p>
+      <table>
+        <thead><tr><th>Download</th><th>File</th><th>Size</th><th>Version</th></tr></thead>
+        <tbody>
+          <tr><td>Android</td><td>MINEPVP-v1.1-REDESIGN.apk</td><td>254888408 bytes</td><td>versionName 1.0, versionCode 30</td></tr>
+          <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>94082388 bytes</td><td>1.0.0</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Permissions in the published APK</h2>
+      <p><code>aapt dump permissions</code> and <code>aapt dump badging</code> on the published APK reported package <code>com.minepvp.launcher</code> and these permissions. Location permissions were not in that dump.</p>
+      <table>
+        <thead><tr><th>Permission</th><th>Why it is there</th></tr></thead>
+        <tbody>
+          <tr><td>INTERNET, ACCESS_NETWORK_STATE</td><td>Downloads and account sign-in.</td></tr>
+          <tr><td>RECORD_AUDIO</td><td>Optional microphone for a recording. The newer source starts muted.</td></tr>
+          <tr><td>FOREGROUND_SERVICE and the projection, data-sync, and special-use types</td><td>Screen recording while Minecraft is open.</td></tr>
+          <tr><td>POST_NOTIFICATIONS</td><td>Recording status.</td></tr>
+          <tr><td>VIBRATE</td><td>Button feedback.</td></tr>
+          <tr><td>READ and WRITE external storage, max SDK 28</td><td>Older Android storage. Not used on current Android versions.</td></tr>
+          <tr><td>READ_PHONE_STATE</td><td>Present in this published APK. The launcher does not read phone state. A newer build removes it, and that build is not the file offered here yet.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Data stored on the device</h2>
+      <ul>
+        <li>Account files stay in the app's private folder. The published APK stores tokens in plaintext. The newer source encrypts them with the Android Keystore on Android 6 and newer. Android 5.0 and 5.1 would still be plaintext. That encryption was compiled, not run on a phone.</li>
+        <li>Recordings and screenshots stay on the device. No upload of recordings was found in the source.</li>
+        <li>The published APK allows Android backup. The newer source excludes the accounts folder from backup rules. That exclusion was not run as a device backup.</li>
+        <li>Deleting an account removes its file. Android does not promise that deleted bytes are unrecoverable.</li>
+      </ul>
+
+      <h2>Sign-in</h2>
+      <p>The newer source signs in to Ely.by with the public device-code client <code>ely</code> over HTTPS and does not embed a client secret. An older build was compiled from source that did contain one. That secret has not been rotated, and a completed Ely.by login was not finished in testing. Microsoft sign-in was not run either.</p>
+
+      <h2>Newer Android build, not published</h2>
+      <p>File <code>MINEPVP-v1.0.1-rc2.apk</code>, 254893702 bytes, versionName 1.0.1, versionCode 31. SHA-256 <code>FEA3DBAB03A91D16401D9F63DEEB7172983712653FD7C20DB37286AD06D9FE97</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Its permission dump has no <code>READ_PHONE_STATE</code> and no location permissions. It was not installed, so startup, login, download, recording, and Minecraft launch for this file are untested.</p>
+
+      <h2>Windows</h2>
+      <p>The newer Windows executable is unsigned. Its manifest asks for normal user rights, not administrator. SHA-256 of that unpublished file: <code>27DA79DC61C022D18991047518CB36C80C8589999450FE39346F04FCC6617ECA</code>. It was not launched. NuGet's vulnerability list reported no vulnerable packages for the Windows project at the time of the check. That is not a malware scan.</p>
+
+      <h2>How to repeat the APK check</h2>
+      <ol>
+        <li>Download the APK from the button on the home page.</li>
+        <li>Compare the size with 254888408 bytes.</li>
+        <li>Run <code>aapt dump badging</code> and <code>aapt dump permissions</code> from Android build-tools.</li>
+        <li>Confirm the package is <code>com.minepvp.launcher</code> and read the permission list yourself.</li>
+      </ol>
+      <p>No VirusTotal report and no OWASP certificate are claimed here, because those reviews were not run.</p>
+      <p><a class="btn" href="index.html">Back to MINEPVP</a></p>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap copy">© 2026 Rehman Plaz · MINEPVP · <a href="privacy.html">Privacy and checks</a></div>
+  </footer>
+  <script>
+    window.addEventListener("load", function () {
+      setTimeout(function () { document.getElementById("gate").classList.add("hide"); }, 400);
+    });
+  </script>
+</body>
+</html>

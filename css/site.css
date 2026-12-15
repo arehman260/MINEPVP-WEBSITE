@@ -261,6 +261,27 @@ footer.foot {
 .foot a:hover { color: var(--gold); }
 .copy { margin-top: 16px; color: #b7b09a; font-size: 13px; }
 
+.proof { padding: 18px 0 8px; }
+.proof h2 { margin: 28px 0 8px; font-size: 22px; }
+.proof p, .proof li { color: var(--muted); line-height: 1.55; }
+.note {
+  margin: 16px 0;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.proof table { width: 100%; border-collapse: collapse; background: var(--panel); }
+.proof th, .proof td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+.proof th { color: var(--gold); font-weight: 600; }
+.proof code { color: var(--ink); }
+
 .modal {
   position: fixed;
   inset: 0;
