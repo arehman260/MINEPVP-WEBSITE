@@ -41,18 +41,18 @@
   </header>
   <main class="proof">
     <div class="wrap">
-      <p class="pixel" style="color:#f5c518">Checked 15 December 2026</p>
+      <p class="pixel" style="color:#f5c518">Checked 26 December 2026</p>
       <h2>What you can verify</h2>
       <div class="note">
         <p>This page lists checks that were actually run on the files linked from this site. It is not a security certificate, and it does not say the launcher is free of every risk. Anyone can repeat the file checks below.</p>
       </div>
 
       <h2>The file this site offers today</h2>
-      <p>The download buttons still serve the 15 December 2026 release. A newer Android build exists on the build machine and has not been installed on a phone, so it is not the public download.</p>
+      <p>The Android button serves the 26 December 2026 APK. That file was signed and checked on the build machine. It has not been installed on a phone, so startup, login, world install, and Minecraft launch for this file are untested. The Windows button still serves the 15 December 2026 zip.</p>
       <table>
         <thead><tr><th>Download</th><th>File</th><th>Size</th><th>Version</th></tr></thead>
         <tbody>
-          <tr><td>Android</td><td>MINEPVP-v1.1-REDESIGN.apk</td><td>254888408 bytes</td><td>versionName 1.0, versionCode 30</td></tr>
+          <tr><td>Android</td><td>MINEPVP-v1.0.4.apk</td><td>254552199 bytes</td><td>versionName 1.0.4, versionCode 34</td></tr>
           <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>94082388 bytes</td><td>1.0.0</td></tr>
         </tbody>
       </table>
@@ -63,28 +63,27 @@
         <thead><tr><th>Permission</th><th>Why it is there</th></tr></thead>
         <tbody>
           <tr><td>INTERNET, ACCESS_NETWORK_STATE</td><td>Downloads and account sign-in.</td></tr>
-          <tr><td>RECORD_AUDIO</td><td>Optional microphone for a recording. The newer source starts muted.</td></tr>
+          <tr><td>RECORD_AUDIO</td><td>Optional microphone for a recording.</td></tr>
           <tr><td>FOREGROUND_SERVICE and the projection, data-sync, and special-use types</td><td>Screen recording while Minecraft is open.</td></tr>
           <tr><td>POST_NOTIFICATIONS</td><td>Recording status.</td></tr>
           <tr><td>VIBRATE</td><td>Button feedback.</td></tr>
           <tr><td>READ and WRITE external storage, max SDK 28</td><td>Older Android storage. Not used on current Android versions.</td></tr>
-          <tr><td>READ_PHONE_STATE</td><td>Present in this published APK. The launcher does not read phone state. A newer build removes it, and that build is not the file offered here yet.</td></tr>
         </tbody>
       </table>
 
       <h2>Data stored on the device</h2>
       <ul>
-        <li>Account files stay in the app's private folder. The published APK stores tokens in plaintext. The newer source encrypts them with the Android Keystore on Android 6 and newer. Android 5.0 and 5.1 would still be plaintext. That encryption was compiled, not run on a phone.</li>
+        <li>Account files stay in the app's private folder. This APK includes Android Keystore token protection for Android 6 and newer. Android 5.0 and 5.1 still store tokens as written. That protection was compiled into the APK, not run on a phone.</li>
         <li>Recordings and screenshots stay on the device. No upload of recordings was found in the source.</li>
-        <li>The published APK allows Android backup. The newer source excludes the accounts folder from backup rules. That exclusion was not run as a device backup.</li>
+        <li>This APK allows Android backup and excludes the accounts folder in the backup rules. That exclusion was compiled, not run as a device backup.</li>
         <li>Deleting an account removes its file. Android does not promise that deleted bytes are unrecoverable.</li>
       </ul>
 
       <h2>Sign-in</h2>
       <p>The newer source signs in to Ely.by with the public device-code client <code>ely</code> over HTTPS and does not embed a client secret. An older build was compiled from source that did contain one. That secret has not been rotated, and a completed Ely.by login was not finished in testing. Microsoft sign-in was not run either.</p>
 
-      <h2>Newer Android build, not published</h2>
-      <p>File <code>MINEPVP-v1.0.1-rc2.apk</code>, 254893702 bytes, versionName 1.0.1, versionCode 31. SHA-256 <code>FEA3DBAB03A91D16401D9F63DEEB7172983712653FD7C20DB37286AD06D9FE97</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Its permission dump has no <code>READ_PHONE_STATE</code> and no location permissions. It was not installed, so startup, login, download, recording, and Minecraft launch for this file are untested.</p>
+      <h2>Published Android file checks</h2>
+      <p>File <code>MINEPVP-v1.0.4.apk</code>, 254552199 bytes, versionName 1.0.4, versionCode 34. SHA-256 <code>EE6F9468E7156D62B230D041F518EF5456FA89B965E4887D95C732073D0B1148</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump has no <code>READ_PHONE_STATE</code> and no location permissions. The packaged PVP world zip inside the APK has 588 files, <code>level.dat</code>, <code>icon.png</code>, and 67 region files. The APK was not installed on a phone.</p>
 
       <h2>Windows</h2>
       <p>The newer Windows executable is unsigned. Its manifest asks for normal user rights, not administrator. SHA-256 of that unpublished file: <code>27DA79DC61C022D18991047518CB36C80C8589999450FE39346F04FCC6617ECA</code>. It was not launched. NuGet's vulnerability list reported no vulnerable packages for the Windows project at the time of the check. That is not a malware scan.</p>
@@ -92,7 +91,7 @@
       <h2>How to repeat the APK check</h2>
       <ol>
         <li>Download the APK from the button on the home page.</li>
-        <li>Compare the size with 254888408 bytes.</li>
+        <li>Compare the size with 254552199 bytes.</li>
         <li>Run <code>aapt dump badging</code> and <code>aapt dump permissions</code> from Android build-tools.</li>
         <li>Confirm the package is <code>com.minepvp.launcher</code> and read the permission list yourself.</li>
       </ol>
