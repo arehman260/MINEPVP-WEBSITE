@@ -1,0 +1,99 @@
+.home-top { padding: 18px 0 0; }
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 280px);
+  align-items: end;
+  gap: 12px;
+  min-height: 280px;
+}
+.home-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding-bottom: 18px; }
+.home-brand .brand img { width: 72px; height: 72px; object-fit: cover; }
+.home-brand .socials { justify-content: flex-start; }
+.home-character {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  object-position: bottom right;
+  animation: hero-bob 4.5s ease-in-out infinite;
+  filter: drop-shadow(0 16px 18px rgba(0,0,0,.45));
+}
+.guide-downloads {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, .85fr);
+  gap: 28px;
+  align-items: start;
+  padding: 18px 0 36px;
+}
+.video-frame {
+  position: relative;
+  padding: 14px;
+  border: 3px solid #f5c518;
+  border-radius: 28px 8px 28px 8px;
+  background: rgba(12, 16, 10, .72);
+  box-shadow: 0 0 0 0 rgba(245,197,24,.45);
+  animation: frame-glow 3.2s ease-in-out infinite;
+}
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 18px 4px 18px 4px;
+  background: #000;
+}
+.guide-title { margin: 14px 0 6px; color: #f5c518; font-size: 16px; }
+.guide-text { margin: 0; color: #f6f3e6; }
+.device { position: relative; padding: 18px 16px 22px; color: #f6f3e6; }
+.device .screen { background: rgba(8, 12, 8, .88); padding: 16px 14px 18px; }
+.device h2 { margin: 6px 0; font-size: 22px; }
+.device p, .device .meta { margin: 6px 0; }
+.device .btn { display: inline-block; margin-top: 8px; animation: btn-pulse 2.4s ease-in-out infinite; }
+.phone {
+  border: 10px solid #1b1f18;
+  border-radius: 36px;
+  background: linear-gradient(#2a3124, #12160f);
+  box-shadow: inset 0 0 0 2px #f5c518;
+}
+.phone::before {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 8px;
+  margin: 0 auto 10px;
+  border-radius: 8px;
+  background: #0b0d09;
+}
+.phone .screen { border-radius: 18px; min-height: 220px; }
+.monitor {
+  border: 12px solid #2a2418;
+  border-radius: 12px;
+  background: #17140e;
+  box-shadow: inset 0 0 0 2px #f5c518;
+}
+.monitor::after {
+  content: "";
+  display: block;
+  width: 84px;
+  height: 16px;
+  margin: 10px auto 0;
+  background: #2a2418;
+  border-radius: 0 0 8px 8px;
+}
+.monitor .screen { min-height: 180px; }
+.update-note { color: #f5c518; font-size: 14px; }
+.device:hover { transform: translateY(-4px); }
+.device .btn:hover { filter: brightness(1.08); }
+
+@keyframes hero-bob { 50% { transform: translateY(-10px); } }
+@keyframes frame-glow { 50% { box-shadow: 0 0 22px rgba(245,197,24,.55); } }
+@keyframes btn-pulse { 50% { transform: scale(1.03); } }
+
+@media (max-width: 800px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr) minmax(120px, 42vw); min-height: 210px; }
+  .home-character { max-height: 230px; }
+  .guide-downloads { grid-template-columns: 1fr; gap: 18px; }
+  .phone, .monitor { max-width: 360px; margin: 0 auto; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-character, .video-frame, .device .btn { animation: none; }
+}

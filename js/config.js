@@ -78,7 +78,7 @@ window.MINEPVP_CONFIG = {
     {
       title: "Guide and For Servers",
       platforms: "Android and Windows",
-      text: "Guide plays the Rehman Plaz launcher video inside MINEPVP. For Servers opens the SkinsRestorer upload page so a skin can be prepared for servers.",
+      text: "Guide opens the MINEPVP website. For Servers opens the SkinsRestorer upload page so a skin can be prepared for servers.",
       icon: "guide"
     },
     {

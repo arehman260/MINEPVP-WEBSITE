@@ -55,15 +55,16 @@
     var android = manifest.android;
     var windows = manifest.windows;
     document.getElementById("pc-card").innerHTML =
-      '<div class="platform">' + windowsMark() + "Windows</div><h2>PC Launcher</h2>" +
-      "<p>MINEPVP for Windows. Unzip it and run MINEPVP.exe. The recorder library and PVP world travel with it.</p>" +
+      '<div class="screen"><div class="platform">' + windowsMark() + "Windows</div><h2>PC Launcher</h2>" +
+      "<p>MINEPVP for Windows. Unzip it and run MINEPVP.exe.</p>" +
       '<div class="meta">Version ' + windows.versionName + " · " + windows.sizeLabel + " · " + windows.built + "</div>" +
-      '<a class="btn" href="' + windows.file + '" download>Download for PC</a>';
+      '<a class="btn" href="' + windows.file + '">Download for PC</a></div>';
     document.getElementById("android-card").innerHTML =
-      '<div class="platform">' + androidMark() + "Android</div><h2>Android Launcher</h2>" +
+      '<div class="screen"><div class="platform">' + androidMark() + "Android</div><h2>Android Launcher</h2>" +
       "<p>MINEPVP for Android. Package " + android.versionName + ", build " + android.versionCode + ".</p>" +
+      '<p class="update-note">If you already have MINEPVP installed, update it — don\'t reinstall.</p>' +
       '<div class="meta">' + android.fileName + " · " + android.sizeLabel + " · " + android.built + "</div>" +
-      '<a class="btn" href="' + android.file + '" download>Download APK</a>';
+      '<a class="btn" href="' + android.file + '">Download APK</a></div>';
     document.getElementById("foot-android").textContent = "Android · " + android.versionName + " (" + android.sizeLabel + ")";
     document.getElementById("foot-windows").textContent = "Windows · " + windows.versionName + " (" + windows.sizeLabel + ")";
   }).catch(function () {

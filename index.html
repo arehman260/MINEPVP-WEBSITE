@@ -10,7 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=12">
+  <link rel="stylesheet" href="css/site.css?v=13">
+  <link rel="stylesheet" href="css/home.css?v=13">
 </head>
 <body>
   <div class="world" id="world">
@@ -29,25 +30,32 @@
     </div>
   </div>
 
-  <header class="top">
-    <div class="wrap top-row">
-      <a class="brand" href="#top">
-        <img src="assets/logo.jpg" alt="MINEPVP logo">
-        <span class="pixel">MINEPVP</span>
-      </a>
-      <h1 class="mark pixel">REHMAN PLAZ</h1>
-      <nav class="socials" id="header-socials" aria-label="Social"></nav>
+  <header class="top home-top">
+    <div class="wrap home-hero">
+      <div class="home-brand">
+        <a class="brand" href="#top">
+          <img src="assets/logo.jpg" alt="MINEPVP logo">
+          <span class="pixel">MINEPVP</span>
+        </a>
+        <nav class="socials" id="header-socials" aria-label="Social"></nav>
+        <h1 class="mark pixel">REHMAN PLAZ</h1>
+      </div>
+      <img class="home-character" src="assets/character.png" alt="Rehman Plaz Minecraft character">
     </div>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero-stage">
-          <img class="hero-character" src="assets/character.png" alt="Rehman Plaz Minecraft character">
-          <article class="card dl-card pc" id="pc-card"></article>
-          <article class="card dl-card android" id="android-card"></article>
+    <section class="guide-downloads wrap">
+      <div class="guide-col">
+        <div class="video-frame">
+          <iframe id="guide-player" title="MINEPVP guide video" src="https://www.youtube.com/embed/MwWs_Fo9cLk?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
+        <h2 class="pixel guide-title">GUIDE</h2>
+        <p class="guide-text">Watch how to install MINEPVP and start Minecraft.</p>
+      </div>
+      <div class="download-col">
+        <article class="device phone" id="android-card"></article>
+        <article class="device monitor" id="pc-card"></article>
       </div>
     </section>
 
@@ -127,6 +135,6 @@
   </div>
 
   <script src="js/config.js"></script>
-  <script src="js/site.js?v=12"></script>
+  <script src="js/site.js?v=13"></script>
 </body>
 </html>
