@@ -52,7 +52,7 @@
       <table>
         <thead><tr><th>Download</th><th>File</th><th>Size</th><th>Version</th></tr></thead>
         <tbody>
-          <tr><td>Android</td><td>MINEPVP-v1.0.5.apk</td><td>254555701 bytes</td><td>versionName 1.0.5, versionCode 35</td></tr>
+          <tr><td>Android</td><td>MINEPVP-v1.0.6.apk</td><td>254555734 bytes</td><td>versionName 1.0.6, versionCode 36</td></tr>
           <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>94082388 bytes</td><td>1.0.0</td></tr>
         </tbody>
       </table>
@@ -68,6 +68,7 @@
           <tr><td>POST_NOTIFICATIONS</td><td>Recording status.</td></tr>
           <tr><td>VIBRATE</td><td>Button feedback.</td></tr>
           <tr><td>READ and WRITE external storage, max SDK 28</td><td>Older Android storage. Not used on current Android versions.</td></tr>
+          <tr><td>READ_PHONE_STATE</td><td>Declared because a packaged graphics library implies it. The launcher does not read phone state.</td></tr>
         </tbody>
       </table>
 
@@ -83,7 +84,7 @@
       <p>The newer source signs in to Ely.by with the public device-code client <code>ely</code> over HTTPS and does not embed a client secret. An older build was compiled from source that did contain one. That secret has not been rotated, and a completed Ely.by login was not finished in testing. Microsoft sign-in was not run either.</p>
 
       <h2>Published Android file checks</h2>
-      <p>File <code>MINEPVP-v1.0.5.apk</code>, 254555701 bytes, versionName 1.0.5, versionCode 35. SHA-256 <code>6C742DFB9A5EDE73972BA11C05C5E66D77FE3E86B5FDCEB78D483E39CE7187F2</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump has no <code>READ_PHONE_STATE</code> and no location permissions. The packaged PVP world zip inside the APK has 588 files, <code>level.dat</code>, <code>icon.png</code>, and 172 region files. The APK was not installed on a phone.</p>
+      <p>File <code>MINEPVP-v1.0.6.apk</code>, 254555734 bytes, versionName 1.0.6, versionCode 36. SHA-256 <code>F54B13F78C9F097EA4A841ADB586D61FD94EF54E90D6EDBFE4CA06F8763CA80A</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump includes <code>READ_PHONE_STATE</code> and no location permissions. The packaged PVP world zip inside the APK has 588 files, <code>level.dat</code>, <code>icon.png</code>, and 172 region files. The APK was not installed on a phone.</p>
 
       <h2>Windows</h2>
       <p>The newer Windows executable is unsigned. Its manifest asks for normal user rights, not administrator. SHA-256 of that unpublished file: <code>27DA79DC61C022D18991047518CB36C80C8589999450FE39346F04FCC6617ECA</code>. It was not launched. NuGet's vulnerability list reported no vulnerable packages for the Windows project at the time of the check. That is not a malware scan.</p>
@@ -91,7 +92,7 @@
       <h2>How to repeat the APK check</h2>
       <ol>
         <li>Download the APK from the button on the home page.</li>
-        <li>Compare the size with 254555701 bytes.</li>
+        <li>Compare the size with 254555734 bytes.</li>
         <li>Run <code>aapt dump badging</code> and <code>aapt dump permissions</code> from Android build-tools.</li>
         <li>Confirm the package is <code>com.minepvp.launcher</code> and read the permission list yourself.</li>
       </ol>
