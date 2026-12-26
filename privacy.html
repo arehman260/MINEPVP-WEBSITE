@@ -48,12 +48,12 @@
       </div>
 
       <h2>The file this site offers today</h2>
-      <p>The Android button serves the 27 December 2026 APK. That file was signed, installed over the existing launcher on an Infinix X6836, and launched. Worlds, mods, control maps, and the existing Ely.by session were still present after the update. The Windows button still serves the 15 December 2026 zip.</p>
+      <p>The Android button serves the 27 December 2026 build 43 APK. That file was signed and checked on this PC. The phone was not connected, so this build was not installed over the existing launcher. The Windows button serves the 27 December 2026 zip. The new Windows window opened on this PC. A practice-world sample on this PC showed 19 FPS before the view distance was lowered and 21 FPS afterward. This page does not claim 90 FPS or a 20 to 30 ms ping.</p>
       <table>
         <thead><tr><th>Download</th><th>File</th><th>Size</th><th>Version</th></tr></thead>
         <tbody>
-          <tr><td>Android</td><td>MINEPVP-v1.0.1.apk</td><td>261663317 bytes</td><td>versionName 1.0.1, versionCode 42</td></tr>
-          <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>94082388 bytes</td><td>1.0.0</td></tr>
+          <tr><td>Android</td><td>MINEPVP-v1.0.1.apk</td><td>261666078 bytes</td><td>versionName 1.0.1, versionCode 43</td></tr>
+          <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>122489929 bytes</td><td>1.0.1</td></tr>
         </tbody>
       </table>
 
@@ -63,6 +63,7 @@
         <thead><tr><th>Permission</th><th>Why it is there</th></tr></thead>
         <tbody>
           <tr><td>INTERNET, ACCESS_NETWORK_STATE</td><td>Downloads and account sign-in.</td></tr>
+          <tr><td>ACCESS_WIFI_STATE, CHANGE_WIFI_STATE, WAKE_LOCK</td><td>Held only while the game service is running, so Wi-Fi and the CPU stay awake during a match.</td></tr>
           <tr><td>RECORD_AUDIO</td><td>Optional microphone for a recording.</td></tr>
           <tr><td>FOREGROUND_SERVICE and the projection, data-sync, and special-use types</td><td>Screen recording while Minecraft is open.</td></tr>
           <tr><td>POST_NOTIFICATIONS</td><td>Recording status.</td></tr>
@@ -81,13 +82,13 @@
       </ul>
 
       <h2>Sign-in</h2>
-      <p>This APK opens Ely.by sign-in inside the launcher and exchanges the returned code over HTTPS. After the update install, the existing Ely.by account still showed as signed in. A fresh Ely.by login and Microsoft sign-in were not run in this check.</p>
+      <p>This APK opens Ely.by sign-in inside the launcher and exchanges the returned code over HTTPS. Build 43 was not installed on the phone in this check, so the existing Ely.by session was not rechecked. A fresh Ely.by login and Microsoft sign-in were not run.</p>
 
       <h2>Published Android file checks</h2>
-      <p>File <code>MINEPVP-v1.0.1.apk</code>, 261663317 bytes, versionName 1.0.1, versionCode 42. SHA-256 <code>ADED0FE26ACA7DECA56A7D1B2D2981BCC2352CC7EC40EAC30D45DE33C81D0AE6</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump includes <code>READ_PHONE_STATE</code> and no location permissions. The APK was installed over the existing <code>com.minepvp.launcher</code> install with the same signing certificate. This page does not claim a frame-rate target or a ping repair.</p>
+      <p>File <code>MINEPVP-v1.0.1.apk</code>, 261666078 bytes, versionName 1.0.1, versionCode 43. SHA-256 <code>502C9F499D68172BD3F323404DBC18CFD5B1C64BEE8A09379A829038BCA26C40</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump includes <code>READ_PHONE_STATE</code> and no location permissions. This build was not installed on the phone. This page does not claim a frame-rate target or a ping repair.</p>
 
       <h2>Windows</h2>
-      <p>The newer Windows executable is unsigned. Its manifest asks for normal user rights, not administrator. SHA-256 of that unpublished file: <code>27DA79DC61C022D18991047518CB36C80C8589999450FE39346F04FCC6617ECA</code>. It was not launched. NuGet's vulnerability list reported no vulnerable packages for the Windows project at the time of the check. That is not a malware scan.</p>
+      <p>The Windows executable is unsigned. SHA-256 of <code>MINEPVP.exe</code>: <code>843D20AA8DEBDD372E194581F3DA22C28E9B61107AF9FDB36FAD6EFA4C558006</code>. SHA-256 of <code>MINEPVP-Windows.zip</code>: <code>0438B86F299B8801FCB6E9350EB5CE6F00F8EF27F25A6C60234E965D56420BF6</code>. The launcher window opened on this PC. That is not a malware scan.</p>
 
       <h2>How to repeat the APK check</h2>
       <ol>
