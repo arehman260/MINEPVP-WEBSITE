@@ -11,10 +11,10 @@
   },
   "windows": {
     "name": "MINEPVP PC Launcher",
-    "file": "https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.2/MINEPVP-Windows.zip",
+    "file": "https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.3/MINEPVP-Windows.zip",
     "fileName": "MINEPVP-Windows.zip",
     "versionName": "1.0.1",
-    "bytes": 122489929,
+    "bytes": 122491907,
     "sizeLabel": "117 MB",
     "built": "2026-12-27",
     "contents": ["MINEPVP.exe", "ScreenRecorderLib.dll", "pvp-world.zip"]
