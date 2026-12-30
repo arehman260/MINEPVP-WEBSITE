@@ -431,7 +431,7 @@ footer.foot {
 .page h1 { margin: 0 0 10px; font-size: clamp(30px, 4vw, 44px); }
 .page h2 { margin: 28px 0 8px; font-size: 22px; }
 .page p, .page li { color: var(--muted); line-height: 1.6; }
-.page a { color: var(--gold-light); }
+.page a:not(.btn) { color: var(--gold-light); }
 .toc {
   display: flex;
   flex-wrap: wrap;
@@ -456,6 +456,9 @@ footer.foot {
 }
 .proof th { color: var(--gold-light); font-weight: 600; }
 .proof code { color: var(--text); overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .proof th, .proof td { padding: 6px; font-size: 13px; overflow-wrap: anywhere; }
+}
 .note {
   margin: 16px 0;
   padding: 14px 16px;
