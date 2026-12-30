@@ -455,7 +455,7 @@ footer.foot {
   font-size: 14px;
 }
 .proof th { color: var(--gold-light); font-weight: 600; }
-.proof code { color: var(--text); }
+.proof code { color: var(--text); overflow-wrap: anywhere; }
 .note {
   margin: 16px 0;
   padding: 14px 16px;
