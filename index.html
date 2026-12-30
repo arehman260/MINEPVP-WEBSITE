@@ -4,49 +4,74 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <base href="/MINEPVP-WEBSITE/">
-  <title>MINEPVP — Rehman Plaz</title>
-  <meta name="description" content="Official MINEPVP website by Rehman Plaz. Download the Android and Windows Minecraft Java launchers, explore the features, and watch Rehman Plaz.">
-  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=12">
+  <title>MINEPVP Launcher — Android and Windows</title>
+  <meta name="description" content="Download the MINEPVP Minecraft Java launcher for Android and Windows. Features, install guide, videos, and privacy notes from Rehman Plaz.">
+  <link rel="canonical" href="https://arehman260.github.io/MINEPVP-WEBSITE/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MINEPVP Launcher — Android and Windows">
+  <meta property="og:description" content="Minecraft Java launcher for Android and Windows, with a PVP pack, mods, recording, and Featured Servers.">
+  <meta property="og:url" content="https://arehman260.github.io/MINEPVP-WEBSITE/">
+  <meta property="og:image" content="https://arehman260.github.io/MINEPVP-WEBSITE/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MINEPVP Launcher — Android and Windows">
+  <meta name="twitter:description" content="Download MINEPVP for Android and Windows.">
+  <meta name="twitter:image" content="https://arehman260.github.io/MINEPVP-WEBSITE/assets/og-image.jpg">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/site.css?v=22">
 </head>
 <body>
-  <div class="world" id="world">
-    <video class="world-video" autoplay muted loop playsinline>
-      <source src="assets/background.mp4" type="video/mp4">
-    </video>
-    <div class="world-shade"></div>
-    <canvas id="dust"></canvas>
-    <div class="floaters" id="floaters"></div>
-  </div>
-
-  <div class="gate" id="gate">
-    <div>
-      <img src="assets/logo.jpg" alt="MINEPVP">
-      <p class="pixel">Entering</p>
-    </div>
-  </div>
+  <a class="skip" href="index.html#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
 
   <header class="top">
     <div class="wrap top-row">
-      <a class="brand" href="#top">
-        <img src="assets/logo.jpg" alt="MINEPVP logo">
-        <span class="pixel">MINEPVP</span>
+      <a class="brand" href="index.html">
+        <img src="assets/logo-sm.webp" alt="" width="44" height="44">
+        <span>MINEPVP</span>
       </a>
-      <h1 class="mark pixel">REHMAN PLAZ</h1>
-      <nav class="socials" id="header-socials" aria-label="Social"></nav>
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#download">Download</a>
+        <a href="guide.html">Guide</a>
+        <a href="index.html#videos">Videos</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav class="socials header-socials" id="header-socials" aria-label="Social"></nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <img class="hero-logo" src="assets/logo.webp" alt="MINEPVP Launcher" width="220" height="220">
+          <p class="kicker">Minecraft Java · Android and Windows</p>
+          <h1>Launch Minecraft Java with MINEPVP</h1>
+          <p class="lead">Install versions, keep instances separate, add mods, record gameplay, and join servers from one launcher on your phone or PC.</p>
+          <div class="hero-actions">
+            <a class="btn" id="hero-android" href="index.html#download">Download for Android</a>
+            <a class="btn ghost" id="hero-pc" href="index.html#download">Download for PC</a>
+            <a class="btn ghost" href="guide.html">Read the guide</a>
+          </div>
+        </div>
+        <img class="hero-character" src="assets/character.webp" alt="MINEPVP character" width="340" height="567">
+      </div>
+    </section>
+
+    <section id="download">
       <div class="wrap">
-        <div class="hero-stage">
-          <img class="hero-character" src="assets/character.png" alt="Rehman Plaz Minecraft character">
-          <article class="card dl-card pc" id="pc-card"></article>
-          <article class="card dl-card android" id="android-card"></article>
+        <div class="section-title">
+          <h2>Download</h2>
+          <p>Get the latest MINEPVP build for your phone or PC.</p>
+        </div>
+        <p class="note-bar">If you already have MINEPVP installed, update it instead of reinstalling.</p>
+        <div class="dl-grid">
+          <article class="device phone" id="android-card">Loading the Android download…</article>
+          <article class="device pc" id="pc-card">Loading the Windows download…</article>
         </div>
       </div>
     </section>
@@ -54,26 +79,68 @@
     <section id="features">
       <div class="wrap">
         <div class="section-title">
-          <h2 class="pixel">ENTER THE WORLD OF MINEPVP</h2>
-          <p>Your Minecraft experience, upgraded. Discover powerful tools, smoother gameplay, customization and everything you need in one launcher.</p>
+          <h2>Features</h2>
+          <p>Everything you can do in MINEPVP today.</p>
         </div>
         <div class="cards" id="feature-cards"></div>
+        <aside class="planned">
+          <span class="badge-planned">Planned</span>
+          <h3>MINEPVP accounts, friends, diamonds, and cosmetics</h3>
+          <p>Coming later. These features are not available yet.</p>
+          <ul>
+            <li>MINEPVP accounts</li>
+            <li>Friends</li>
+            <li>Earned diamonds</li>
+            <li>Cosmetics</li>
+          </ul>
+        </aside>
       </div>
     </section>
 
-    <section id="watch">
+    <section id="screenshots">
       <div class="wrap">
         <div class="section-title">
-          <h2 class="pixel">WATCH REHMAN PLAZ</h2>
-          <p>Explore the latest Minecraft adventures, gameplay, updates and videos.</p>
+          <h2>Screenshots</h2>
+          <p>The MINEPVP launcher and gameplay from Theobald's PVP Practice world.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot shot-pc" id="pc-dashboard-shot">
+            <img src="assets/shots/pc-dashboard.webp" alt="MINEPVP PC dashboard" loading="lazy" width="1370" height="749">
+            <figcaption>PC dashboard</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shots/practice-world.webp" alt="PVP practice world interior with item displays" loading="lazy" width="1600" height="702">
+            <figcaption>Practice world interior</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shots/practice-lobby.webp" alt="PVP practice lobby with kit displays" loading="lazy" width="1600" height="702">
+            <figcaption>Practice lobby</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shots/practice-arena.webp" alt="PVP practice arena with a training dummy" loading="lazy" width="1600" height="702">
+            <figcaption>Practice arena</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shots/practice-room.webp" alt="PVP practice room with a dummy and weapon displays" loading="lazy" width="1600" height="702">
+            <figcaption>Practice room</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Videos</h2>
+          <p>Videos from Rehman Plaz.</p>
         </div>
         <div class="rail-wrap">
           <div class="rail" id="rail">
             <div class="track" id="track"></div>
           </div>
           <div class="arrows">
-            <button class="btn" type="button" id="prev">Previous</button>
-            <button class="btn" type="button" id="next">Next</button>
+            <button class="btn ghost" type="button" id="prev">Previous</button>
+            <button class="btn ghost" type="button" id="next">Next</button>
           </div>
         </div>
         <div class="watch-actions">
@@ -85,7 +152,7 @@
     <section id="community">
       <div class="wrap">
         <div class="section-title">
-          <h2 class="pixel">JOIN THE REHMAN PLAZ COMMUNITY</h2>
+          <h2>Community</h2>
         </div>
         <div class="community" id="community-cards"></div>
       </div>
@@ -95,15 +162,15 @@
   <footer class="foot">
     <div class="wrap foot-grid">
       <div>
-        <img src="assets/logo.jpg" alt="MINEPVP">
-        <p class="pixel" style="color:#f5c518">REHMAN PLAZ</p>
-        <p>MINEPVP is the Minecraft Java launcher for Android and Windows.</p>
+        <img src="assets/logo-sm.webp" alt="MINEPVP Launcher" width="56" height="56" loading="lazy">
+        <p>MINEPVP is a Minecraft Java launcher for Android and Windows by Rehman Plaz.</p>
         <a href="privacy.html">Privacy and checks</a>
+        <a href="guide.html">Install and help guide</a>
       </div>
       <div>
         <strong>Downloads</strong>
-        <a id="foot-android" href="https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.0.1-43/MINEPVP-v1.0.1.apk">Android APK</a>
-        <a id="foot-windows" href="https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.3/MINEPVP-Windows.zip">Windows launcher</a>
+        <a id="foot-android" href="https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.0.1-44/MINEPVP-v1.0.1.apk">Android APK</a>
+        <a id="foot-windows" href="https://github.com/arehman260/MINEPVP-WEBSITE/releases/download/v1.4/MINEPVP-Windows.zip">Windows launcher</a>
       </div>
       <div>
         <strong>Social</strong>
@@ -112,6 +179,7 @@
         <a href="https://www.facebook.com/rehmanplaz">Facebook · rehmanplaz</a>
       </div>
     </div>
+    <div class="wrap disclaimer">MINEPVP is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</div>
     <div class="wrap copy">© 2026 Rehman Plaz · MINEPVP</div>
   </footer>
 
@@ -126,7 +194,7 @@
     </div>
   </div>
 
-  <script src="js/config.js"></script>
-  <script src="js/site.js?v=12"></script>
+  <script src="js/config.js?v=22"></script>
+  <script src="js/site.js?v=22"></script>
 </body>
 </html>

@@ -6,54 +6,56 @@
   <base href="/MINEPVP-WEBSITE/">
   <title>Privacy and checks — MINEPVP</title>
   <meta name="description" content="What the MINEPVP launcher asks for, what was checked on the published files, and what is still open.">
-  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=12">
+  <link rel="canonical" href="https://arehman260.github.io/MINEPVP-WEBSITE/privacy.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Privacy and checks — MINEPVP">
+  <meta property="og:description" content="What the MINEPVP launcher asks for, and what was checked on the published files.">
+  <meta property="og:url" content="https://arehman260.github.io/MINEPVP-WEBSITE/privacy.html">
+  <meta property="og:image" content="https://arehman260.github.io/MINEPVP-WEBSITE/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/site.css?v=22">
 </head>
 <body>
-  <div class="world">
-    <video class="world-video" autoplay muted loop playsinline>
-      <source src="assets/background.mp4" type="video/mp4">
-    </video>
-    <div class="world-shade"></div>
-  </div>
-  <div class="gate" id="gate">
-    <div>
-      <img src="assets/logo.jpg" alt="MINEPVP">
-      <p class="pixel">Entering</p>
-    </div>
-  </div>
+  <a class="skip" href="privacy.html#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
+
   <header class="top">
     <div class="wrap top-row">
       <a class="brand" href="index.html">
-        <img src="assets/logo.jpg" alt="MINEPVP logo">
-        <span class="pixel">MINEPVP</span>
+        <img src="assets/logo-sm.webp" alt="" width="44" height="44">
+        <span>MINEPVP</span>
       </a>
-      <h1 class="mark pixel">PRIVACY</h1>
-      <nav class="socials" aria-label="Social">
-        <a href="https://www.youtube.com/@rehmanplaz"><small>YouTube</small></a>
-        <a href="https://www.instagram.com/rehmanplaz"><small>Instagram</small></a>
-        <a href="https://www.facebook.com/rehmanplaz"><small>Facebook</small></a>
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#download">Download</a>
+        <a href="guide.html">Guide</a>
+        <a href="index.html#videos">Videos</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
       </nav>
+      <nav class="socials header-socials" id="header-socials" aria-label="Social"></nav>
     </div>
   </header>
-  <main class="proof">
+
+  <main id="main" class="page proof">
     <div class="wrap">
-      <p class="pixel" style="color:#f5c518">Checked 27 December 2026</p>
-      <h2>What you can verify</h2>
+      <p class="kicker">Checked 30 December 2026</p>
+      <h1>What you can verify</h1>
       <div class="note">
         <p>This page lists checks that were actually run on the files linked from this site. It is not a security certificate, and it does not say the launcher is free of every risk. Anyone can repeat the file checks below.</p>
       </div>
 
       <h2>The file this site offers today</h2>
-      <p>The Android button serves the 27 December 2026 build 43 APK. That file was signed and checked on this PC. The phone was not connected, so this build was not installed over the existing launcher. The Windows button serves the 27 December 2026 zip. The new Windows window opened on this PC. A practice-world sample on this PC showed 19 FPS before the view distance was lowered and 21 FPS afterward. This page does not claim 90 FPS or a 20 to 30 ms ping.</p>
+      <p>The Android button serves the 30 December 2026 build 44 APK. That file was signed and checked on this PC. The phone was not connected, so this build was not installed over the existing launcher or run on a device. The Windows button serves the 30 December 2026 v1.4 zip. This page does not promise a frame rate or a ping value.</p>
       <table>
         <thead><tr><th>Download</th><th>File</th><th>Size</th><th>Version</th></tr></thead>
         <tbody>
-          <tr><td>Android</td><td>MINEPVP-v1.0.1.apk</td><td>261666078 bytes</td><td>versionName 1.0.1, versionCode 43</td></tr>
-          <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>122491907 bytes</td><td>1.0.1</td></tr>
+          <tr><td>Android</td><td>MINEPVP-v1.0.1.apk</td><td>262655217 bytes</td><td>versionName 1.0.1, versionCode 44</td></tr>
+          <tr><td>Windows</td><td>MINEPVP-Windows.zip</td><td>163486067 bytes</td><td>1.0.1 (release v1.4)</td></tr>
         </tbody>
       </table>
 
@@ -82,18 +84,21 @@
       </ul>
 
       <h2>Sign-in</h2>
-      <p>This APK opens Ely.by sign-in inside the launcher and exchanges the returned code over HTTPS. Build 43 was not installed on the phone in this check, so the existing Ely.by session was not rechecked. A fresh Ely.by login and Microsoft sign-in were not run.</p>
+      <p>This APK opens Ely.by sign-in inside the launcher and exchanges the returned code over HTTPS. Build 44 was not installed on the phone in this check, so the existing Ely.by session was not rechecked. A fresh Ely.by login and Microsoft sign-in were not run.</p>
+
+      <h2>Featured Servers</h2>
+      <p>Featured Servers contacts the listed Minecraft servers directly to check status. Those checks go to the server addresses in the directory and in your own server list, so those servers can see your IP address. To find a server's port, the Android launcher may send a DNS lookup for that server's address to Google Public DNS (8.8.8.8). Windows uses your normal system DNS. The launcher also starts Minecraft with a small helper that reports which menu is open and asks Minecraft to connect when you choose a server. The helper only exchanges files on your device.</p>
 
       <h2>Published Android file checks</h2>
-      <p>File <code>MINEPVP-v1.0.1.apk</code>, 261666078 bytes, versionName 1.0.1, versionCode 43. SHA-256 <code>502C9F499D68172BD3F323404DBC18CFD5B1C64BEE8A09379A829038BCA26C40</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump includes <code>READ_PHONE_STATE</code> and no location permissions. This build was not installed on the phone. This page does not claim a frame-rate target or a ping repair.</p>
+      <p>File <code>MINEPVP-v1.0.1.apk</code>, 262655217 bytes, versionName 1.0.1, versionCode 44. SHA-256 <code>FE82B9DF58FDB38F1EB9377F69A0EC118076E5D793D77B007A90CF1B81EA48BB</code>. Signed with certificate <code>CN=MINEPVP</code>, v1 and v2 signatures. Certificate SHA-256 <code>1573C431701CD1F55B164DD42FD951B2FF6D087811DC951C9EE9CF15298F1C7C</code>. The permission dump includes <code>READ_PHONE_STATE</code> and no location permissions. This build was not installed on the phone. This page does not claim a frame-rate target or a ping repair.</p>
 
       <h2>Windows</h2>
-      <p>The Windows executable is unsigned. SHA-256 of <code>MINEPVP.exe</code>: <code>EEECCB0B114A29626B1162D438EDD2157FBD824BC70044FF07FC27E591A2206F</code>. SHA-256 of <code>MINEPVP-Windows.zip</code>: <code>BD3F0DD6536008F744394176B32EF5B60F353AF28E173E87FDA45D9FBB66BEF1</code>. The launcher window opened on this PC and showed 3072 MB allocated. Settings now has a memory slider. That is not a malware scan.</p>
+      <p>The Windows executable is unsigned. SHA-256 of <code>MINEPVP.exe</code>: <code>D8592400A8FD740BD421F90893015E4C4AF1FE386462F904B91A03713F4DC0E5</code>. SHA-256 of <code>MINEPVP-Windows.zip</code>: <code>9E84097B71A9B7DEC4EDF6FDC986438967B7DF8D1E2328942C57B102B496E60E</code>. The packaged launcher opened on this PC. In a test instance, it started Minecraft 1.21.11, showed the server panel on the title screen, and began a connection to a local test address. On startup it contacts this website for the update list and opens a connection to piston-meta.mojang.com to measure ping. These checks are not a malware scan.</p>
 
       <h2>How to repeat the APK check</h2>
       <ol>
         <li>Download the APK from the button on the home page.</li>
-        <li>Compare the size with 261663317 bytes.</li>
+        <li>Compare the size with 262655217 bytes.</li>
         <li>Run <code>aapt dump badging</code> and <code>aapt dump permissions</code> from Android build-tools.</li>
         <li>Confirm the package is <code>com.minepvp.launcher</code> and read the permission list yourself.</li>
       </ol>
@@ -101,13 +106,31 @@
       <p><a class="btn" href="index.html">Back to MINEPVP</a></p>
     </div>
   </main>
+
   <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <img src="assets/logo-sm.webp" alt="MINEPVP Launcher" width="56" height="56" loading="lazy">
+        <p>MINEPVP is a Minecraft Java launcher for Android and Windows by Rehman Plaz.</p>
+        <a href="guide.html">Install and help guide</a>
+        <a href="index.html">Home</a>
+      </div>
+      <div>
+        <strong>Downloads</strong>
+        <a href="index.html#download">Android and PC</a>
+      </div>
+      <div>
+        <strong>Social</strong>
+        <a href="https://www.youtube.com/@rehmanplaz">YouTube · @rehmanplaz</a>
+        <a href="https://www.instagram.com/rehmanplaz">Instagram · @rehmanplaz</a>
+        <a href="https://www.facebook.com/rehmanplaz">Facebook · rehmanplaz</a>
+      </div>
+    </div>
+    <div class="wrap disclaimer">MINEPVP is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</div>
     <div class="wrap copy">© 2026 Rehman Plaz · MINEPVP · <a href="privacy.html">Privacy and checks</a></div>
   </footer>
-  <script>
-    window.addEventListener("load", function () {
-      setTimeout(function () { document.getElementById("gate").classList.add("hide"); }, 400);
-    });
-  </script>
+
+  <script src="js/config.js?v=22"></script>
+  <script src="js/site.js?v=22"></script>
 </body>
 </html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/MINEPVP-WEBSITE/">
+  <title>Guide — MINEPVP</title>
+  <meta name="description" content="Install, update, and use the MINEPVP launcher on Android and Windows, including accounts, versions, RAM, mods, the PVP pack, servers, and controls.">
+  <link rel="canonical" href="https://arehman260.github.io/MINEPVP-WEBSITE/guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Guide — MINEPVP">
+  <meta property="og:description" content="Install and use MINEPVP on Android and Windows.">
+  <meta property="og:url" content="https://arehman260.github.io/MINEPVP-WEBSITE/guide.html">
+  <meta property="og:image" content="https://arehman260.github.io/MINEPVP-WEBSITE/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/site.css?v=22">
+</head>
+<body>
+  <a class="skip" href="guide.html#main">Skip to content</a>
+  <div class="site-bg" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-sm.webp" alt="" width="44" height="44">
+        <span>MINEPVP</span>
+      </a>
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#download">Download</a>
+        <a href="guide.html" aria-current="page">Guide</a>
+        <a href="index.html#videos">Videos</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav class="socials header-socials" id="header-socials" aria-label="Social"></nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="kicker">Help</p>
+      <h1>MINEPVP guide</h1>
+      <p>This page covers installing, updating, and using the Android and Windows launchers. If you already have MINEPVP installed, update it instead of reinstalling.</p>
+      <nav class="toc" aria-label="Guide sections">
+        <a href="guide.html#android">Android install</a>
+        <a href="guide.html#windows">PC install</a>
+        <a href="guide.html#accounts">Accounts</a>
+        <a href="guide.html#versions">Versions</a>
+        <a href="guide.html#ram">RAM</a>
+        <a href="guide.html#mods">Mods</a>
+        <a href="guide.html#pvp">PVP pack</a>
+        <a href="guide.html#servers">Featured Servers</a>
+        <a href="guide.html#controls">Android controls</a>
+        <a href="guide.html#skins">Server skins</a>
+        <a href="guide.html#troubleshooting">Troubleshooting</a>
+      </nav>
+
+      <h2 id="android">Install and update on Android</h2>
+      <ol>
+        <li>Download the APK from the <a href="index.html#download">Download</a> section.</li>
+        <li>Open the file. If Android asks, allow installs from that browser or file manager.</li>
+        <li>The package name is <code>com.minepvp.launcher</code>. The launcher supports Android 5.0 and newer.</li>
+        <li>If MINEPVP is already installed, install the new APK over it. Do not uninstall first. Uninstalling removes worlds, versions, mods, accounts, and control maps.</li>
+      </ol>
+
+      <h2 id="windows">Install and update on PC</h2>
+      <ol>
+        <li>Download the Windows zip from the <a href="index.html#download">Download</a> section.</li>
+        <li>Unzip it to a folder you can keep. The zip contains <code>MINEPVP.exe</code>, <code>ScreenRecorderLib.dll</code>, <code>pvp-world.zip</code>, and a <code>backgrounds</code> folder.</li>
+        <li>Keep all of them together in the same folder. The recorder needs the DLL, and the PVP pack looks for <code>pvp-world.zip</code> beside the launcher.</li>
+        <li>Run <code>MINEPVP.exe</code>. Windows may warn because the executable is unsigned.</li>
+        <li>Game files, instances, and settings are stored in <code>%AppData%\MINEPVP</code>. To update, replace the files in the unzip folder with the new ones. Do not delete the AppData folder.</li>
+      </ol>
+
+      <h2 id="accounts">Accounts</h2>
+      <p>Open Accounts and choose one of these:</p>
+      <ul>
+        <li><strong>Ely.by</strong> — sign in with an Ely.by account. Skin changes use the Ely.by skin page.</li>
+        <li><strong>Microsoft</strong> — sign in with a Microsoft account that owns Minecraft Java.</li>
+        <li><strong>Local</strong> — play with a local name. A local account is asked to sign in with Ely.by or Microsoft before skins can be used.</li>
+      </ul>
+      <p>Account files stay on the device. See <a href="privacy.html">Privacy and checks</a> for what was actually inspected.</p>
+
+      <h2 id="versions">Choosing a version</h2>
+      <p>Pick a Minecraft Java version and a loader. Android supports Vanilla, Fabric, Forge, NeoForge, and Quilt. The Windows launcher installs and starts Vanilla and Fabric. Each loader and version keeps its own mods, resource packs, shaders, and worlds, so one setup does not mix with another. Download the version before you press Play if it is not installed yet.</p>
+
+      <h2 id="ram">RAM</h2>
+      <p>Give Minecraft enough memory to run, and leave memory for the phone or PC. Too little RAM makes the game hitch or crash. Too much RAM can starve the rest of the system.</p>
+      <ul>
+        <li>Android: open Settings and use the Java memory allocation slider. The launcher picks a default from the device memory.</li>
+        <li>Windows: open Settings and use the memory slider. On a PC with 6 GB or more, the usual starting value is 3072 MB. The slider stays at least 1024 MB and leaves memory for Windows.</li>
+      </ul>
+
+      <h2 id="mods">Mods</h2>
+      <p>Use the Mods page to import or remove a jar. Install Mods opens Modrinth inside the launcher. Install by name accepts one project name per line and installs matches for the selected version. Only add mods that match both the Minecraft version and the loader.</p>
+
+      <h2 id="pvp">PVP pack for Fabric 1.21.11</h2>
+      <p>The tested PVP pack is for Minecraft 1.21.11. On Android the button is PVP SPECIAL. On Windows the page is PVP MODE PACKS.</p>
+      <ul>
+        <li>Select or install a 1.21.11 instance first. The Windows pack is configured for Fabric 1.21.11. Android also accepts a NeoForge 1.21.11 instance for the performance set.</li>
+        <li>The pack installs performance mods, Mini Items, Night Vision, AppleSkin, and Theobald's PVP Practice world.</li>
+        <li>If a valid practice world is already in Singleplayer, it is left alone.</li>
+        <li>Other Minecraft versions are not given this pack.</li>
+      </ul>
+
+      <h2 id="servers">Featured Servers</h2>
+      <p>Featured Servers lists Indian, Pakistani, and International servers, followed by the servers you added yourself in Minecraft's Multiplayer screen.</p>
+      <ul>
+        <li>On Android, open Servers in the launcher sidebar or the Servers panel on the Minecraft title screen. On Windows, open Multiplayer Servers or use the panel on the left of the Minecraft title screen.</li>
+        <li>Select a server, then choose Join on Android or Connect on Windows. Copy IP copies the address.</li>
+        <li>Joining straight from the title screen works on supported versions, including Fabric and Vanilla 1.21.11. On other versions, the launcher copies the IP so you can paste it in the Multiplayer screen.</li>
+        <li>New instances get a starter set of featured servers in their Multiplayer list. On an existing instance, use the Add featured servers button. Servers you delete stay deleted.</li>
+        <li>Player counts appear only after a successful status check. If status is unavailable, the check did not get an answer at that moment, and the server may still be reachable.</li>
+      </ul>
+
+      <h2 id="controls">Android controls</h2>
+      <ul>
+        <li>Each custom button has four mapping slots. Empty slots are skipped. A normal button holds all of its filled slots together while pressed, which is how F3 + F4 opens the game mode switcher.</li>
+        <li>Turn on Special Function to play the filled slots one after another from a single press. For example, map a hotbar slot, then attack, then another slot, then attack again.</li>
+        <li>Function Speed appears in the button editor when Special Function is on. Each button keeps its own value from 1 to 100. Higher values shorten the waits between steps, and Minecraft still reads input once per game tick.</li>
+        <li>To combine buttons, open a button in the controls editor and tap Connect Buttons. Tap the other buttons in the order they should run, then tap the X in the top-right corner and choose Save. One press of the new Connected Button runs them in that order.</li>
+        <li>Tap Connect Buttons again on a Connected Button to add more. For an Elytra and Mace combo, build each step as its own button with your own hotbar slots, then connect them in order.</li>
+        <li>Disconnect shows the buttons inside the group. Tap the ones to restore, then tap X and Save. If one member remains, it becomes a normal button again. If none remain, the group is removed.</li>
+      </ul>
+      <p>Keep a built-in control map. Add your own presets instead of deleting the last built-in map.</p>
+
+      <h2 id="skins">Skins on servers</h2>
+      <p>Many servers use SkinsRestorer. Prepare a skin at <a href="https://skinsrestorer.net/upload">https://skinsrestorer.net/upload</a>. The launcher's For Servers button opens that page. Ely.by and Microsoft accounts can also change skins from the launcher. A local name cannot.</p>
+
+      <h2 id="troubleshooting">Troubleshooting</h2>
+      <ul>
+        <li>Android update fails or asks you to uninstall: stop. Uninstalling deletes launcher data. The new APK must be signed with the same certificate as the installed app.</li>
+        <li>Windows recorder does nothing: confirm <code>ScreenRecorderLib.dll</code> is still beside <code>MINEPVP.exe</code>.</li>
+        <li>PVP world is missing on Windows: confirm <code>pvp-world.zip</code> is still beside <code>MINEPVP.exe</code>, then install the pack again.</li>
+        <li>PVP pack refuses to install: select Minecraft 1.21.11 with a supported loader.</li>
+        <li>Game closes on launch: lower RAM, then try again. On Android, also lower the resolution scale if the device is short on memory.</li>
+        <li>A Microsoft sign-in fails: the account must own Minecraft Java.</li>
+        <li>Download failed: check the internet connection and free storage, then retry.</li>
+      </ul>
+      <p><a class="btn" href="index.html#download">Back to downloads</a></p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <img src="assets/logo-sm.webp" alt="MINEPVP Launcher" width="56" height="56" loading="lazy">
+        <p>MINEPVP is a Minecraft Java launcher for Android and Windows by Rehman Plaz.</p>
+        <a href="privacy.html">Privacy and checks</a>
+        <a href="index.html">Home</a>
+      </div>
+      <div>
+        <strong>Downloads</strong>
+        <a href="index.html#download">Android and PC</a>
+      </div>
+      <div>
+        <strong>Social</strong>
+        <a href="https://www.youtube.com/@rehmanplaz">YouTube · @rehmanplaz</a>
+        <a href="https://www.instagram.com/rehmanplaz">Instagram · @rehmanplaz</a>
+        <a href="https://www.facebook.com/rehmanplaz">Facebook · rehmanplaz</a>
+      </div>
+    </div>
+    <div class="wrap disclaimer">MINEPVP is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</div>
+    <div class="wrap copy">© 2026 Rehman Plaz · MINEPVP</div>
+  </footer>
+
+  <script src="js/config.js?v=22"></script>
+  <script src="js/site.js?v=22"></script>
+</body>
+</html>

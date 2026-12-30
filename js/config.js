@@ -30,8 +30,14 @@ window.MINEPVP_CONFIG = {
     {
       title: "PVP Special",
       platforms: "Android and Windows",
-      text: "One click installs the Fabric 1.21.11 PVP pack: performance mods and Theobald's PVP Practice world. On Windows this page is called PVP Mode Packs.",
+      text: "Install the Fabric 1.21.11 PVP pack: performance mods, AppleSkin, and Theobald's PVP Practice world. On Windows this page is called PVP Mode Packs.",
       icon: "sword"
+    },
+    {
+      title: "Featured Servers",
+      platforms: "Android and Windows",
+      text: "Browse Indian, Pakistani, and International servers, plus servers you add yourself. Check live status, join a server, or copy its IP.",
+      icon: "server"
     },
     {
       title: "Modrinth inside the launcher",
@@ -54,7 +60,7 @@ window.MINEPVP_CONFIG = {
     {
       title: "Worlds manager",
       platforms: "Android and Windows",
-      text: "Import a world from a zip or a folder. The PVP practice world is installed only for Fabric 1.21.11, and an existing valid world is left alone.",
+      text: "Import a world from a zip or a folder. The PVP practice world is installed only for the 1.21.11 PVP pack, and an existing valid world is left alone.",
       icon: "world"
     },
     {
@@ -78,8 +84,20 @@ window.MINEPVP_CONFIG = {
     {
       title: "Guide and For Servers",
       platforms: "Android and Windows",
-      text: "Guide plays the Rehman Plaz launcher video inside MINEPVP. For Servers opens the SkinsRestorer upload page so a skin can be prepared for servers.",
+      text: "Guide opens this website's help pages. For Servers opens https://skinsrestorer.net/upload so a skin can be prepared for servers that use SkinsRestorer.",
       icon: "guide"
+    },
+    {
+      title: "Android controls",
+      platforms: "Android",
+      text: "Each custom button has four mapping slots. Special Function plays those slots as a sequence. Function Speed is set per button. Connect Buttons groups controls, and Disconnect splits them again.",
+      icon: "controls"
+    },
+    {
+      title: "PC dashboard",
+      platforms: "Windows",
+      text: "Find pages, worlds, mods, versions, and servers from one search bar on the redesigned home screen.",
+      icon: "search"
     },
     {
       title: "Controls and backgrounds",
